@@ -1,0 +1,43 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+=============================================
+
+Session Converter incorporates components from the following third-party
+open-source projects. Each component remains under its respective license:
+
+1. Python Runtime & Standard Library (PSF License Agreement)
+   Copyright (c) 2001-2026 Python Software Foundation. All rights reserved.
+   https://docs.python.org/3/license.html
+
+2. pywebview (BSD 3-Clause License)
+   Copyright (c) 2014-2017, Roman Sirokov. All rights reserved.
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+   - Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+   - Redistributions in binary form must reproduce the above copyright notice,
+     this list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+   - Neither the name of the copyright holder nor the names of its contributors
+     may be used to endorse or promote products derived from this software
+     without specific prior written permission.
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+3. pythonnet (MIT License)
+   Copyright (c) 2006-2021 the contributors of the Python.NET project.
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, subject to the following copyright/permission notice.
+
+4. Pillow (MIT-CMU License)
+   Copyright (c) 1997-2011 Secret Labs AB; Copyright (c) 1995-2011 Fredrik Lundh;
+   Copyright (c) 2010 Jeffrey 'Alex' Clark and contributors.
+   Permission to use, copy, modify, and distribute for any purpose without fee
+   is granted provided copyright and permission notices appear in all copies.
+
+5. PyInstaller Bootloader (GPLv2-or-later with Bootloader Exception - Setup Installer)
+   Copyright (c) 2010-2023 PyInstaller Development Team.
+
+6. Microsoft Edge WebView2 Runtime (Loaded via system runtime if installed)
+   https://developer.microsoft.com/en-us/microsoft-edge/webview2/

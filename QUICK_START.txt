@@ -1,0 +1,36 @@
+SESSION CONVERTER v2.3.0 (WINDOWS FREEWARE)
+===========================================
+
+1. QUICK INSTALL
+- Run "Session Converter Setup.exe".
+- If Windows SmartScreen shows an unrecognized-app prompt (unsigned freeware):
+  Click "More info" -> click "Run anyway".
+- Click Install (automatically creates Desktop and Start Menu shortcuts).
+- Uninstall anytime via Windows Settings -> Apps -> Installed apps -> Session Converter.
+
+2. BASIC USAGE
+- Select any session from the list (Antigravity / Claude Code / ZCode / Kilo / Codex / Copilot).
+- In the bottom bar, pick the Target platform and project Folder -> click "Convert & Sync".
+- Resume the session on the target tool using the generated command or Desktop app
+  (for example: claude --resume <id>, or open ZCode Desktop).
+
+3. REAL-TIME LIVE SYNC
+- After converting once, the session pair stays linked (highlighted in green).
+- New turns appended in Claude / ZCode / Codex / Kilo sync automatically without overwriting history
+  and export a clean context file to .agents/claude_sync_context.md inside the project folder.
+- If Antigravity IDE is installed, a global context rule is automatically placed under
+  ~/.gemini/config/rules/.
+
+4. ACCOUNT SWITCHING & AUTO-UNLOCK
+- The "Acc Lock" column displays live on-disk status for each session:
+  + "Locked" (red): Contains account-bound signatures or encrypted reasoning blocks
+    (click the Locked pill directly or press "Unlock Acc" to clear in-place in 1 click).
+  + "Ready" (green): Clean — safe to resume on any account.
+- Auto-Unlock on Account Switch is enabled by default: when you switch accounts in
+  Claude Code, Codex, ZCode, or Kilo, locked sessions are automatically unlocked in-place
+  while keeping their exact session IDs and Live Sync links intact (toggleable in Settings).
+
+5. PRIVACY & REQUIREMENTS
+- Runs 100% locally offline on your PC. Zero telemetry or remote data uploads.
+- On older Windows 10 installations without Microsoft Edge WebView2 Runtime, download it at:
+  https://developer.microsoft.com/en-us/microsoft-edge/webview2/

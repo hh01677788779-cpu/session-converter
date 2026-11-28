@@ -1,0 +1,27 @@
+SESSION CONVERTER - END USER LICENSE AGREEMENT (EULA)
+Version 2.3.0 (Windows Distribution)
+
+Copyright (c) 2026 Session Converter. All rights reserved.
+
+1. GRANT OF LICENSE
+You are granted a free, non-exclusive, non-transferable license to install
+and run the Session Converter software ("Software") on Windows computers for
+personal or internal team productivity use. You may redistribute the official,
+unmodified installer package free of charge to others.
+
+2. RESTRICTIONS
+Except where permitted by applicable law or open-source component terms:
+- You may NOT sell, rent, lease, sublicense, or charge fees for this Software.
+- You may NOT decompile, disassemble, reverse-engineer, or attempt to extract
+  or derive the source code of the compiled executable binaries.
+- You may NOT remove or alter proprietary notices, logos, or copyright labels.
+
+3. PRIVACY & LOCAL PROCESSING
+The Software runs 100% locally on your computer. It reads and converts local
+AI session files stored on your machine and does not transmit conversation
+data, credentials, or telemetry to any external server.
+
+4. DISCLAIMER OF WARRANTY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY DATA LOSS OR DAMAGES
+ARISING FROM THE USE OF THIS SOFTWARE.
